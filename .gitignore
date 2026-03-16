@@ -6,4 +6,5 @@ __pycache__/
 data/all_scores_*.csv
 data/top10_ethical_*.csv
 data/top10_unethical_*.csv
+data/engagement_counters.json
 output/
